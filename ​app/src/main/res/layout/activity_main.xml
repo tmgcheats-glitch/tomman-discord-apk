@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#000000">
+
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:background="#111111">
+
+        <EditText
+            android:id="@+id/keyInput"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:hint="Enter Key / Owner Key"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#888888"
+            android:background="#000000"
+            android:paddingHorizontal="10dp"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/btnVerifyKey"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="UNLOCK"
+            android:textColor="#000000"
+            android:backgroundTint="#FFFFFF"
+            android:layout_marginStart="6dp" />
+
+        <Button
+            android:id="@+id/btnOwnerPanel"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="KEYS"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#222222"
+            android:visibility="gone"
+            android:layout_marginStart="4dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/tabStrip"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:orientation="horizontal"
+        android:background="#0A0A0A"
+        android:visibility="gone">
+
+        <Button android:id="@+id/tab1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="D1" android:textColor="#FFFFFF" android:backgroundTint="#1A1A1A" />
+        <Button android:id="@+id/tab2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="D2" android:textColor="#FFFFFF" android:backgroundTint="#1A1A1A" />
+        <Button android:id="@+id/tab3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="D3" android:textColor="#FFFFFF" android:backgroundTint="#1A1A1A" />
+        <Button android:id="@+id/tab4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="D4" android:textColor="#FFFFFF" android:backgroundTint="#1A1A1A" />
+        <Button android:id="@+id/tab5" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:text="D5" android:textColor="#FFFFFF" android:backgroundTint="#1A1A1A" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/vcBar"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:orientation="horizontal"
+        android:background="#141414"
+        android:paddingHorizontal="6dp"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/btnJoinAllVc"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="VC ALL"
+            android:textColor="#000000"
+            android:backgroundTint="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnToggleMicAll"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="MIC ALL"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#262626"
+            android:layout_marginStart="6dp" />
+
+        <Button
+            android:id="@+id/btnInjectVoice"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="INJECT"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#262626"
+            android:layout_marginStart="6dp" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/webContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#000000" />
+</LinearLayout>
